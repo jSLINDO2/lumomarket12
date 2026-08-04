@@ -1,0 +1,53 @@
+.how-it-works-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+@media (max-width: 900px) {
+  .how-it-works-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+  .how-it-works-grid { grid-template-columns: 1fr; }
+}
+
+.how-it-works-card {
+  position: relative;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 26px 22px;
+}
+
+.how-it-works-step {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--border-strong);
+  font-weight: 600;
+}
+
+.how-it-works-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background: var(--blue-glow-soft);
+  color: var(--accent-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.how-it-works-card h4 {
+  font-size: 15.5px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.how-it-works-card p {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}

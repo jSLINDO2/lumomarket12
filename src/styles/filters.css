@@ -1,0 +1,135 @@
+.filter-sidebar {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  height: fit-content;
+}
+
+.filter-sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+.filter-sidebar-header h3 {
+  font-size: 16px;
+  font-family: var(--font-body);
+  font-weight: 700;
+}
+.filter-clear {
+  background: transparent;
+  border: none;
+  color: var(--accent-text);
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 4px;
+}
+.filter-clear:hover { text-decoration: underline; }
+
+.filter-group {
+  border-top: 1px solid var(--border-subtle);
+  padding: 14px 0;
+}
+.filter-group:first-of-type { border-top: none; padding-top: 16px; }
+
+.filter-group-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 0 0 12px;
+}
+.filter-group-header svg { color: var(--text-tertiary); }
+
+.filter-group-body {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.filter-radio, .filter-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  position: relative;
+}
+
+.filter-subgroup-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  margin: 12px 0 6px;
+}
+.filter-radio-sub { padding-left: 4px; }
+.filter-radio-sub2 { padding-left: 18px; font-size: 12.5px; }
+.filter-radio:hover, .filter-checkbox:hover { color: var(--text-primary); }
+
+.filter-radio input, .filter-checkbox input {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-surface);
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.filter-radio input { border-radius: 50%; }
+.filter-checkbox input { border-radius: 4px; }
+
+.filter-radio input:checked, .filter-checkbox input:checked {
+  border-color: var(--blue-primary);
+  background: var(--blue-primary);
+  box-shadow: 0 0 0 3px var(--blue-glow-soft);
+}
+.filter-checkbox input:checked::after {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 5px;
+  height: 9px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.filter-radio input:checked::after {
+  content: '';
+  position: absolute;
+  left: 4.5px;
+  top: 4.5px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: white;
+}
+
+.filter-count {
+  margin-left: auto;
+  font-size: 11px;
+  color: var(--text-tertiary);
+  font-family: var(--font-mono);
+}
+
+.filter-price-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.filter-price-row .input { padding: 9px 11px; font-size: 13.5px; }
+
+@media (max-width: 1024px) {
+  .filter-sidebar { display: none; }
+  .filter-sidebar.mobile-open { display: flex; flex-direction: column; }
+}
